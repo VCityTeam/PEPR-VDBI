@@ -389,7 +389,7 @@ This test analyses the prompt categories and patterns proposed in White et al. (
 | Output Customization | Output Automater        | Generation of lists (Q1-Q8)      |
 | Output Customization | Output Automater        | Generation of tables (Q2, Q4-Q7) |
 |                      | Persona                 |                                  |
-|                      | Visualization Generator |                                  |
+|                      | visualisation Generator |                                  |
 |                      | Recipe                  |                                  |
 |                      | Template                |                                  |
 | Error Identification | Fact Check List         |                                  |

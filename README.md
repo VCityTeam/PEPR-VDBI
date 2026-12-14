@@ -3,7 +3,7 @@
 [![Check Markdown Links](https://github.com/VCityTeam/PEPR-VDBI/actions/workflows/markdown-links.yml/badge.svg)](https://github.com/VCityTeam/PEPR-VDBI/actions/workflows/markdown-links.yml)
 [![CodeQL](https://github.com/VCityTeam/PEPR-VDBI/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/VCityTeam/PEPR-VDBI/actions/workflows/github-code-scanning/codeql)
 
-Data integration, analysis, and visualization tests for the **Programmes et Équipements Prioritaires de Recherche - Ville Durable et Bâtiment Innovant** (PEPR VDBI) "Veille"
+Data integration, analysis, and visualisation tests for the **Programmes et Équipements Prioritaires de Recherche - Ville Durable et Bâtiment Innovant** (PEPR VDBI) "Veille"
 
 ## What is the purpose of the PEPR-VDBI Veille?
 
@@ -37,7 +37,7 @@ Data integration tests with LLMs
 
 \*Also refered to in the documentation as data mining and data extraction
 
-- [Classical data integration](/data-visualization/src/index.md)
+- [Classical data integration](/data-visualisation/src/index.md)
 - AI-based unstructured data integration documentation
   - [Experimentation documentation](/data-integration/README.md)
   - [Methodology](/data-integration/README.md)
@@ -49,9 +49,9 @@ Data analysis tests for lexicometry and bibliometry
 
 - [Word counts](/data-analysis/wordcount.md)
 
-## [Data visualization :bar_chart:](./data-visualization)
+## [Data visualisation :bar_chart:](./data-visualisation)
 
-Data visualization tests with observable
+Data visualisation tests with observable
 
 > [!TIP]
 > :memo: Other reports, records, and general (non-technical) documentation are archived in [/docs](./docs/)

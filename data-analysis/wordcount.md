@@ -5,7 +5,7 @@ plain text files.
 
 > [!TIP]
 > These word counts can be passed to the
-> [word cloud generator tool](/data-visualization/src/pages/tools/wordclouds.md)
+> [word cloud generator tool](/data-visualisation/src/pages/tools/wordclouds.md)
 > to create word clouds.
 
 ## Table of contents <!-- omit in toc -->
