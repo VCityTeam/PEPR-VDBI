@@ -1,3 +1,6 @@
 [submodule "data-visualisation"]
 	path = data-visualisation
 	url = git@github.com:VCityTeam/PEPR-VDBI-data-visualisation.git
+[submodule "grist-widgets"]
+	path = grist-widgets
+	url = git@github.com:VCityTeam/grist-widgets.git
